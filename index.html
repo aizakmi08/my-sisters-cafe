@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Sister's Cafe | Gold Canyon, AZ - Where Every Cup Feels Like Home</title>
+    <meta name="description" content="My Sister's Cafe - A cozy neighborhood cafe in Gold Canyon, AZ serving delicious breakfast, lunch, and dinner. Fresh ingredients, warm atmosphere, and friendly service.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Pacifico&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-script">My</span>
+                <span class="logo-main">Sister's</span>
+                <span class="logo-cafe">CAFE</span>
+            </a>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#order" class="nav-link">Order Online</a></li>
+                <li><a href="#hours" class="nav-link">Hours</a></li>
+                <li><a href="#location" class="nav-link">Find Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-welcome">Welcome to</p>
+            <h1 class="hero-title">
+                <span class="title-my">My</span>
+                <span class="title-sisters">Sister's</span>
+                <span class="title-cafe">Cafe</span>
+            </h1>
+            <p class="hero-est">EST. 2024</p>
+            <p class="hero-tagline">Where every cup feels like home</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">View Menu</a>
+                <a href="#order" class="btn btn-secondary">Order Online</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <span class="section-label">Our Story</span>
+                    <h2 class="section-title">A Little Piece of Home</h2>
+                    <p class="about-description">
+                        What started as a dream between two sisters has blossomed into Gold Canyon's favorite neighborhood gathering spot. We believe that the best meals are made with love, served with a smile, and shared with good company.
+                    </p>
+                    <p class="about-description">
+                        Every morning, we brew fresh coffee, bake warm pastries, and prepare homestyle dishes using locally-sourced ingredients. Whether you're grabbing breakfast before work, meeting friends for lunch, or enjoying a cozy dinner on the weekends, you're always family here.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M18 8h1a4 4 0 0 1 0 8h-1M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+                                    <line x1="6" y1="1" x2="6" y2="4"></line>
+                                    <line x1="10" y1="1" x2="10" y2="4"></line>
+                                    <line x1="14" y1="1" x2="14" y2="4"></line>
+                                </svg>
+                            </div>
+                            <span>Fresh Brewed Daily</span>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path>
+                                </svg>
+                            </div>
+                            <span>Made with Love</span>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                    <circle cx="9" cy="7" r="4"></circle>
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                </svg>
+                            </div>
+                            <span>Family Owned</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-frame">
+                        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600&h=800&fit=crop" alt="Cozy cafe interior with warm lighting" loading="lazy">
+                    </div>
+                    <div class="image-accent"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hours Section -->
+    <section class="hours" id="hours">
+        <div class="container">
+            <span class="section-label">Visit Us</span>
+            <h2 class="section-title">Our Hours</h2>
+            <div class="hours-card">
+                <div class="hours-grid">
+                    <div class="hours-item">
+                        <span class="day">Sunday</span>
+                        <span class="time">7:00 AM - 2:00 PM</span>
+                    </div>
+                    <div class="hours-item">
+                        <span class="day">Monday</span>
+                        <span class="time">7:00 AM - 2:00 PM</span>
+                    </div>
+                    <div class="hours-item">
+                        <span class="day">Tuesday</span>
+                        <span class="time">7:00 AM - 2:00 PM</span>
+                    </div>
+                    <div class="hours-item">
+                        <span class="day">Wednesday</span>
+                        <span class="time">7:00 AM - 2:00 PM</span>
+                    </div>
+                    <div class="hours-item highlight">
+                        <span class="day">Thursday</span>
+                        <span class="time">7:00 AM - 2:00 PM & 4:00 PM - 8:00 PM</span>
+                    </div>
+                    <div class="hours-item highlight">
+                        <span class="day">Friday</span>
+                        <span class="time">7:00 AM - 2:00 PM & 4:00 PM - 8:00 PM</span>
+                    </div>
+                    <div class="hours-item highlight">
+                        <span class="day">Saturday</span>
+                        <span class="time">7:00 AM - 2:00 PM & 4:00 PM - 8:00 PM</span>
+                    </div>
+                </div>
+                <p class="hours-note">Dinner service available Thursday through Saturday evenings!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <span class="section-label">Delicious Offerings</span>
+            <h2 class="section-title">Our Menu</h2>
+
+            <div class="menu-tabs">
+                <button class="menu-tab active" data-category="breakfast">Breakfast</button>
+                <button class="menu-tab" data-category="lunch">Lunch</button>
+                <button class="menu-tab" data-category="dinner">Dinner</button>
+                <button class="menu-tab" data-category="drinks">Drinks</button>
+                <button class="menu-tab" data-category="desserts">Desserts</button>
+            </div>
+
+            <div class="menu-content">
+                <!-- Breakfast Menu -->
+                <div class="menu-category active" id="breakfast">
+                    <p class="category-description">Served daily from 7:00 AM - 2:00 PM</p>
+
+                    <h3 class="menu-subcategory">Breakfast Combos</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item" data-name="Two Eggs with Meat #1" data-price="14.50">
+                            <div class="menu-item-header">
+                                <h4>#1 Two Eggs with Meat</h4>
+                                <span class="price">$14.50</span>
+                            </div>
+                            <p>Choice of carne asada, bacon, sausage, or ham. Served with home fries & choice of toast, English muffin, biscuit or tortilla</p>
+                        </div>
+                        <div class="menu-item" data-name="Two Eggs with Meat #2" data-price="13.50">
+                            <div class="menu-item-header">
+                                <h4>#2 Two Eggs with Meat</h4>
+                                <span class="price">$13.50</span>
+                            </div>
+                            <p>Served with home fries and choice of toast, English muffin, biscuit or tortilla</p>
+                        </div>
+                        <div class="menu-item" data-name="Two Egg Burrito" data-price="14.50">
+                            <div class="menu-item-header">
+                                <h4>#3 Two Egg Burrito</h4>
+                                <span class="price">$14.50</span>
+                            </div>
+                            <p>Choice of carne asada or ham. Served with home fries and choice of cheese</p>
+                        </div>
+                        <div class="menu-item" data-name="Egg Sandwich" data-price="12.00">
+                            <div class="menu-item-header">
+                                <h4>#4 Egg Sandwich</h4>
+                                <span class="price">$12.00</span>
+                            </div>
+                            <p>Choice of bacon, sausage, or ham. Served with home fries and choice of cheese</p>
+                        </div>
+                        <div class="menu-item" data-name="Pancaker Waffle Combo" data-price="16.00">
+                            <div class="menu-item-header">
+                                <h4>#5 Pancake/Waffle Combo</h4>
+                                <span class="price">$16.00</span>
+                            </div>
+                            <p>Served with two eggs any style</p>
+                        </div>
+                        <div class="menu-item" data-name="French Toast" data-price="9.00">
+                            <div class="menu-item-header">
+                                <h4>#6 French Toast</h4>
+                                <span class="price">$9.00</span>
+                            </div>
+                            <p>Served with bacon or sausage</p>
+                        </div>
+                    </div>
+
+                    <h3 class="menu-subcategory">More Breakfast</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item" data-name="Three Pancakes" data-price="9.00">
+                            <div class="menu-item-header">
+                                <h4>Three Pancakes</h4>
+                                <span class="price">$9.00</span>
+                            </div>
+                            <p>Fluffy buttermilk pancakes. GF option available</p>
+                        </div>
+                        <div class="menu-item" data-name="Belgian Waffle" data-price="9.00">
+                            <div class="menu-item-header">
+                                <h4>Belgian Waffle</h4>
+                                <span class="price">$9.00</span>
+                            </div>
+                            <p>Golden crispy Belgian waffle. Add fruit +$2</p>
+                        </div>
+                        <div class="menu-item" data-name="Chicken & Waffle" data-price="14.50">
+                            <div class="menu-item-header">
+                                <h4>Chicken & Waffle</h4>
+                                <span class="price">$14.50</span>
+                            </div>
+                            <p>Crispy fried chicken with a Belgian waffle</p>
+                        </div>
+                        <div class="menu-item" data-name="Biscuits & Gravy" data-price="10.00">
+                            <div class="menu-item-header">
+                                <h4>Biscuits & Gravy</h4>
+                                <span class="price">$10.00</span>
+                            </div>
+                            <p>Whole plate with 2 biscuits. Half order (1 biscuit) $7</p>
+                        </div>
+                        <div class="menu-item" data-name="Homemade Cinnamon Roll" data-price="7.00">
+                            <div class="menu-item-header">
+                                <h4>Homemade Cinnamon Roll</h4>
+                                <span class="price">$7.00</span>
+                            </div>
+                            <p>Made fresh daily - warm and gooey!</p>
+                        </div>
+                        <div class="menu-item" data-name="Baxter Bowl" data-price="9.00">
+                            <div class="menu-item-header">
+                                <h4>Baxter Bowl</h4>
+                                <span class="price">$9.00</span>
+                            </div>
+                            <p>Potatoes topped with savory gravy</p>
+                        </div>
+                        <div class="menu-item" data-name="Oatmeal" data-price="6.00">
+                            <div class="menu-item-header">
+                                <h4>Oatmeal</h4>
+                                <span class="price">$6.00</span>
+                            </div>
+                            <p>Hearty oatmeal served with small fruit</p>
+                        </div>
+                    </div>
+
+                    <h3 class="menu-subcategory">Small Appetites</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item" data-name="1+1+1" data-price="12.00">
+                            <div class="menu-item-header">
+                                <h4>1+1+1</h4>
+                                <span class="price">$12.00</span>
+                            </div>
+                            <p>One pancake, one egg, one toast, one bacon or sausage</p>
+                        </div>
+                        <div class="menu-item" data-name="1+1" data-price="9.00">
+                            <div class="menu-item-header">
+                                <h4>1+1</h4>
+                                <span class="price">$9.00</span>
+                            </div>
+                            <p>One egg, one toast, one bacon or sausage</p>
+                        </div>
+                        <div class="menu-item" data-name="Kids Grilled Cheese" data-price="10.00">
+                            <div class="menu-item-header">
+                                <h4>Kids Grilled Cheese</h4>
+                                <span class="price">$10.00</span>
+                            </div>
+                            <p>With bacon fries or fruit</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lunch Menu -->
+                <div class="menu-category" id="lunch">
+                    <p class="category-description">Served daily from 11:00 AM - 2:00 PM</p>
+
+                    <h3 class="menu-subcategory">Main Dishes</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item" data-name="Burrito - Carne Asada" data-price="18.00">
+                            <div class="menu-item-header">
+                                <h4>Burrito - Carne Asada</h4>
+                                <span class="price">$18.00</span>
+                            </div>
+                            <p>Includes rice, refried beans, and salsa on the side</p>
+                        </div>
+                        <div class="menu-item" data-name="Burrito - Chicken/Taco Meat" data-price="15.00">
+                            <div class="menu-item-header">
+                                <h4>Burrito - Chicken or Taco Meat</h4>
+                                <span class="price">$15.00</span>
+                            </div>
+                            <p>Includes rice, refried beans, and salsa on the side</p>
+                        </div>
+                        <div class="menu-item" data-name="Taco Plate" data-price="15.00">
+                            <div class="menu-item-header">
+                                <h4>Taco Plate</h4>
+                                <span class="price">$15.00</span>
+                            </div>
+                            <p>Choice of 2 hard or soft tacos. Includes rice, beans & salsa. Carne Asada $16</p>
+                        </div>
+                        <div class="menu-item" data-name="Smothered Burger" data-price="18.00">
+                            <div class="menu-item-header">
+                                <h4>Smothered Burger!</h4>
+                                <span class="price">$18.00</span>
+                            </div>
+                            <p>Cheese, bacon, onion ring, lettuce, tomato & BBQ sauce with french fries</p>
+                        </div>
+                        <div class="menu-item" data-name="Cheeseburger" data-price="13.00">
+                            <div class="menu-item-header">
+                                <h4>Cheeseburger</h4>
+                                <span class="price">$13.00</span>
+                            </div>
+                            <p>Lettuce, tomato, ketchup & pickle</p>
+                        </div>
+                        <div class="menu-item" data-name="Chicken Strips" data-price="10.00">
+                            <div class="menu-item-header">
+                                <h4>Chicken Strips</h4>
+                                <span class="price">$10.00</span>
+                            </div>
+                            <p>Served with fries or chips</p>
+                        </div>
+                    </div>
+
+                    <h3 class="menu-subcategory">Specialty Sandwiches - $16</h3>
+                    <p class="subcategory-note">Served with french fries or onion rings</p>
+                    <div class="menu-grid">
+                        <div class="menu-item" data-name="Philly Cheesesteak" data-price="16.00">
+                            <div class="menu-item-header">
+                                <h4>Philly</h4>
+                                <span class="price">$16.00</span>
+                            </div>
+                            <p>Roast beef, provolone cheese, grilled peppers and onions</p>
+                        </div>
+                        <div class="menu-item" data-name="Ruben on Rye" data-price="16.00">
+                            <div class="menu-item-header">
+                                <h4>Ruben on Rye</h4>
+                                <span class="price">$16.00</span>
+                            </div>
+                            <p>Corned beef, sauerkraut, 1000 island, pickle spear</p>
+                        </div>
+                        <div class="menu-item" data-name="Patty Melt" data-price="16.00">
+                            <div class="menu-item-header">
+                                <h4>Patty Melt</h4>
+                                <span class="price">$16.00</span>
+                            </div>
+                            <p>Grilled beef patty, swiss cheese, grilled onions</p>
+                        </div>
+                        <div class="menu-item" data-name="Pastrami" data-price="16.00">
+                            <div class="menu-item-header">
+                                <h4>Pastrami</h4>
+                                <span class="price">$16.00</span>
+                            </div>
+                            <p>Pastrami, mustard, and pickles on a roll</p>
+                        </div>
+                    </div>
+
+                    <h3 class="menu-subcategory">Sandwiches</h3>
+                    <p class="subcategory-note">All sandwiches served with chips or fries</p>
+                    <div class="menu-grid">
+                        <div class="menu-item" data-name="Ham or Turkey Sandwich" data-price="14.00">
+                            <div class="menu-item-header">
+                                <h4>Ham or Turkey Sandwich</h4>
+                                <span class="price">$14.00</span>
+                            </div>
+                            <p>Choice of sourdough roll or bread, served with meat, cheese, lettuce, tomato, red onion & pickles</p>
+                        </div>
+                        <div class="menu-item" data-name="BLT" data-price="12.00">
+                            <div class="menu-item-header">
+                                <h4>BLT</h4>
+                                <span class="price">$12.00</span>
+                            </div>
+                            <p>Served with mayo and choice of bread</p>
+                        </div>
+                        <div class="menu-item" data-name="Grilled Ham & Cheese" data-price="13.00">
+                            <div class="menu-item-header">
+                                <h4>Grilled Ham & Cheese</h4>
+                                <span class="price">$13.00</span>
+                            </div>
+                            <p>Classic comfort sandwich</p>
+                        </div>
+                        <div class="menu-item" data-name="Grilled Cheese" data-price="8.00">
+                            <div class="menu-item-header">
+                                <h4>Grilled Cheese</h4>
+                                <span class="price">$8.00</span>
+                            </div>
+                            <p>Simple and delicious</p>
+                        </div>
+                    </div>
+
+                    <h3 class="menu-subcategory">Salads & More</h3>
+                    <div class="menu-grid">
+                        <div class="menu-item" data-name="Chef Salad" data-price="13.00">
+                            <div class="menu-item-header">
+                                <h4>Chef Salad</h4>
+                                <span class="price">$13.00</span>
+                            </div>
+                            <p>Served with ham, turkey, bacon, cheese, cucumber, tomato, egg & homemade croutons</p>
+                        </div>
+                        <div class="menu-item" data-name="Cucumber Tomato Salad" data-price="6.00">
+                            <div class="menu-item-header">
+                                <h4>Cucumber Tomato Salad</h4>
+                                <span class="price">$6.00</span>
+                            </div>
+                            <p>Fresh cucumber, tomato, red onion, cilantro, seasonings & Italian dressing</p>
+                        </div>
+                        <div class="menu-item" data-name="My Sisters Chili" data-price="8.00">
+                            <div class="menu-item-header">
+                                <h4>My Sisters Chili</h4>
+                                <span class="price">$8.00</span>
+                            </div>
+                            <p>Hearty homemade chili. Cup $5 | Bowl $8</p>
+                        </div>
+                        <div class="menu-item" data-name="Johnnycake" data-price="4.00">
+                            <div class="menu-item-header">
+                                <h4>Johnnycake</h4>
+                                <span class="price">$4.00</span>
+                            </div>
+                            <p>Similar to cornbread - our house specialty!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dinner Menu -->
+                <div class="menu-category" id="dinner">
+                    <p class="category-description">Served Thursday - Saturday from 4:00 PM - 8:00 PM</p>
+
+                    <h3 class="menu-subcategory">Sandwiches & More</h3>
+                    <p class="subcategory-note">Served with choice of fries, onion rings, or cucumber tomato salad</p>
+                    <div class="menu-grid">
+                        <div class="menu-item" data-name="Patty Melt Dinner" data-price="17.00">
+                            <div class="menu-item-header">
+                                <h4>Patty Melt</h4>
+                                <span class="price">$17.00</span>
+                            </div>
+                            <p>Patty on rye with Swiss cheese, caramelized onions, and 1 side</p>
+                        </div>
+                        <div class="menu-item" data-name="Reuben Sandwich" data-price="17.00">
+                            <div class="menu-item-header">
+                                <h4>Reuben Sandwich</h4>
+                                <span class="price">$17.00</span>
+                            </div>
+                            <p>Corned beef, sauerkraut, Swiss cheese on rye, and 1 side</p>
+                        </div>
+                        <div class="menu-item" data-name="Philly Cheese Steak" data-price="17.00">
+                            <div class="menu-item-header">
+                                <h4>Philly Cheese Steak</h4>
+                                <span class="price">$17.00</span>
+                            </div>
+                            <p>Beef, provolone, bell peppers, onions on a roll with 1 side</p>
+                        </div>
+                        <div class="menu-item" data-name="Arizona Burger" data-price="16.00">
+                            <div class="menu-item-header">
+                                <h4>Arizona Burger</h4>
+                                <span class="price">$16.00</span>
+                            </div>
+                            <p>House patty with pepper jack cheese, green chillies, bacon, and 1 side</p>
+                        </div>
+                        <div class="menu-item" data-name="My Sisters Chili Bowl" data-price="14.00">
+                            <div class="menu-item-header">
+                                <h4>My Sisters Chili Bowl</h4>
+                                <span class="price">$14.00</span>
+                            </div>
+                            <p>Served with our famous Johnny cake</p>
+                        </div>
+                        <div class="menu-item" data-name="Quesadilla" data-price="15.00">
+                            <div class="menu-item-header">
+                                <h4>Quesadilla</h4>
+                                <span class="price">$15.00</span>
+                            </div>
+                            <p>Large flour tortilla with cheese, choice of meat (carne asada, chicken, or ground beef), rice and beans</p>
+                        </div>
+                    </div>
+
+                    <h3 class="menu-subcategory">Family Favorites</h3>
+                    <p class="subcategory-note">Served with small dinner salad and fry bread</p>
+                    <div class="menu-grid">
+                        <div class="menu-item" data-name="Rib Eye Steak" data-price="27.00">
+                            <div class="menu-item-header">
+                                <h4>Rib Eye Steak</h4>
+                                <span class="price">$27.00</span>
+                            </div>
+                            <p>10 oz. steak with choice of 2 sides</p>
+                        </div>
+                        <div class="menu-item" data-name="Fried Chicken" data-price="19.00">
+                            <div class="menu-item-header">
+                                <h4>Fried Chicken</h4>
+                                <span class="price">$19.00</span>
+                            </div>
+                            <p>2 pieces with choice of 2 sides</p>
+                        </div>
+                        <div class="menu-item" data-name="Chicken Fried Steak" data-price="18.00">
+                            <div class="menu-item-header">
+                                <h4>Chicken Fried Steak</h4>
+                                <span class="price">$18.00</span>
+                            </div>
+                            <p>Crispy breaded steak with choice of 2 sides</p>
+                        </div>
+                        <div class="menu-item" data-name="Breaded Pork Chop" data-price="18.00">
+                            <div class="menu-item-header">
+                                <h4>Breaded Pork Chop</h4>
+                                <span class="price">$18.00</span>
+                            </div>
+                            <p>Golden breaded pork chop with a choice of 2 sides</p>
+                        </div>
+                        <div class="menu-item" data-name="Meatloaf" data-price="18.00">
+                            <div class="menu-item-header">
+                                <h4>Meatloaf</h4>
+                                <span class="price">$18.00</span>
+                            </div>
+                            <p>Homestyle meatloaf with a choice of 2 sides</p>
+                        </div>
+                        <div class="menu-item" data-name="Honey Garlic Chicken" data-price="18.00">
+                            <div class="menu-item-header">
+                                <h4>Honey Garlic Chicken</h4>
+                                <span class="price">$18.00</span>
+                            </div>
+                            <p>Served over rice with veggies</p>
+                        </div>
+                    </div>
+
+                    <h3 class="menu-subcategory">Pastas</h3>
+                    <p class="subcategory-note">Served with small dinner salad and fry bread</p>
+                    <div class="menu-grid">
+                        <div class="menu-item" data-name="Chicken Pesto" data-price="15.00">
+                            <div class="menu-item-header">
+                                <h4>Chicken Pesto</h4>
+                                <span class="price">$15.00</span>
+                            </div>
+                            <p>Pasta with chicken in a savory pesto sauce</p>
+                        </div>
+                        <div class="menu-item" data-name="Chicken Alfredo" data-price="16.00">
+                            <div class="menu-item-header">
+                                <h4>Chicken Alfredo</h4>
+                                <span class="price">$16.00</span>
+                            </div>
+                            <p>Creamy alfredo sauce with tender chicken</p>
+                        </div>
+                        <div class="menu-item" data-name="Veggie Alfredo" data-price="15.00">
+                            <div class="menu-item-header">
+                                <h4>Veggie Alfredo</h4>
+                                <span class="price">$15.00</span>
+                            </div>
+                            <p>Creamy alfredo sauce with fresh vegetables</p>
+                        </div>
+                    </div>
+
+                    <div class="sides-box">
+                        <h4>Available Sides</h4>
+                        <p>Mashed Potatoes | Garlic Mashed | Baked Potato | Potato Salad | Fry Bread | Johnny Cake | Onion Rings | Baked Beans | Coleslaw | Cucumber Tomato Salad | Fresh Veggies | Fresh Fruit</p>
+                    </div>
+                </div>
+
+                <!-- Drinks Menu -->
+                <div class="menu-category" id="drinks">
+                    <p class="category-description">Crafted beverages made fresh</p>
+                    <div class="menu-grid">
+                        <div class="menu-item" data-name="Coffee or Hot Tea" data-price="3.00">
+                            <div class="menu-item-header">
+                                <h4>Coffee or Hot Tea</h4>
+                                <span class="price">$3.00</span>
+                            </div>
+                            <p>Fresh brewed with free refills</p>
+                        </div>
+                        <div class="menu-item" data-name="Fresh Iced Tea" data-price="3.00">
+                            <div class="menu-item-header">
+                                <h4>Fresh Iced Tea</h4>
+                                <span class="price">$3.00</span>
+                            </div>
+                            <p>Unsweetened or sweet raspberry</p>
+                        </div>
+                        <div class="menu-item" data-name="Juice" data-price="5.00">
+                            <div class="menu-item-header">
+                                <h4>Juice</h4>
+                                <span class="price">$5.00</span>
+                            </div>
+                            <p>Orange, Apple, or Tomato</p>
+                        </div>
+                        <div class="menu-item" data-name="Milk" data-price="4.50">
+                            <div class="menu-item-header">
+                                <h4>Milk</h4>
+                                <span class="price">$4.50</span>
+                            </div>
+                            <p>Cold and refreshing</p>
+                        </div>
+                        <div class="menu-item" data-name="Chocolate Milk" data-price="5.00">
+                            <div class="menu-item-header">
+                                <h4>Chocolate Milk</h4>
+                                <span class="price">$5.00</span>
+                            </div>
+                            <p>A kid favorite!</p>
+                        </div>
+                        <div class="menu-item" data-name="Hot Chocolate" data-price="3.00">
+                            <div class="menu-item-header">
+                                <h4>Hot Chocolate</h4>
+                                <span class="price">$3.00</span>
+                            </div>
+                            <p>Served with whipped cream</p>
+                        </div>
+                        <div class="menu-item" data-name="Milkshake" data-price="7.00">
+                            <div class="menu-item-header">
+                                <h4>Milkshake</h4>
+                                <span class="price">$7.00</span>
+                            </div>
+                            <p>Strawberry, Chocolate, or Vanilla</p>
+                        </div>
+                        <div class="menu-item" data-name="Fountain Beverages" data-price="3.00">
+                            <div class="menu-item-header">
+                                <h4>Fountain Beverages</h4>
+                                <span class="price">$3.00</span>
+                            </div>
+                            <p>Coke, Diet Coke, Sprite, Dr Pepper, Pink Lemonade</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desserts Menu -->
+                <div class="menu-category" id="desserts">
+                    <p class="category-description">Sweet treats to end your meal</p>
+                    <div class="menu-grid">
+                        <div class="menu-item" data-name="Ice Cream - 1 Scoop" data-price="4.00">
+                            <div class="menu-item-header">
+                                <h4>Ice Cream</h4>
+                                <span class="price">$4.00+</span>
+                            </div>
+                            <p>Cone or bowl. 1 Scoop $4 | 2 Scoops $6 | 3 Scoops $8</p>
+                        </div>
+                        <div class="menu-item" data-name="Ice Cream Sundae" data-price="6.00">
+                            <div class="menu-item-header">
+                                <h4>Ice Cream Sundae</h4>
+                                <span class="price">$6.00+</span>
+                            </div>
+                            <p>Strawberry, chocolate or hot fudge syrup, whipped cream, nuts & cherry. 1 Scoop $6 | 2 Scoops $8 | 3 Scoops $10</p>
+                        </div>
+                        <div class="menu-item" data-name="Banana Split" data-price="8.00">
+                            <div class="menu-item-header">
+                                <h4>Banana Split</h4>
+                                <span class="price">$8.00+</span>
+                            </div>
+                            <p>Classic banana split. Small $8 | Large $11</p>
+                        </div>
+                        <div class="menu-item" data-name="Root Beer Float" data-price="5.00">
+                            <div class="menu-item-header">
+                                <h4>Root Beer Float</h4>
+                                <span class="price">$5.00</span>
+                            </div>
+                            <p>Creamy vanilla ice cream in root beer</p>
+                        </div>
+                        <div class="menu-item" data-name="Homemade Cinnamon Roll" data-price="7.00">
+                            <div class="menu-item-header">
+                                <h4>Homemade Cinnamon Roll</h4>
+                                <span class="price">$7.00</span>
+                            </div>
+                            <p>Made fresh daily - warm and gooey!</p>
+                        </div>
+                        <div class="menu-item" data-name="Scones" data-price="3.00">
+                            <div class="menu-item-header">
+                                <h4>Scones</h4>
+                                <span class="price">$3.00</span>
+                            </div>
+                            <p>Fresh baked daily</p>
+                        </div>
+                        <div class="menu-item" data-name="Johnny Cake" data-price="4.00">
+                            <div class="menu-item-header">
+                                <h4>Johnny Cake</h4>
+                                <span class="price">$4.00</span>
+                            </div>
+                            <p>Our famous cornbread-style cake</p>
+                        </div>
+                        <div class="menu-item" data-name="Banana Bread Loaf" data-price="7.50">
+                            <div class="menu-item-header">
+                                <h4>Banana Bread Loaf</h4>
+                                <span class="price">$7.50</span>
+                            </div>
+                            <p>Take a whole loaf home!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Online Ordering Section -->
+    <section class="order" id="order">
+        <div class="container">
+            <span class="section-label">Convenience</span>
+            <h2 class="section-title">Order Online</h2>
+            <p class="order-subtitle">Place your order for pickup - we'll have it ready when you arrive!</p>
+
+            <div class="order-container">
+                <div class="order-menu">
+                    <h3>Select Items</h3>
+                    <div class="order-categories">
+                        <button class="order-category-btn active" data-category="all">All</button>
+                        <button class="order-category-btn" data-category="breakfast">Breakfast</button>
+                        <button class="order-category-btn" data-category="lunch">Lunch</button>
+                        <button class="order-category-btn" data-category="dinner">Dinner</button>
+                        <button class="order-category-btn" data-category="drinks">Drinks</button>
+                    </div>
+                    <div class="order-items" id="orderItems">
+                        <!-- Populated by JavaScript -->
+                    </div>
+                </div>
+
+                <div class="order-cart">
+                    <h3>Your Order</h3>
+                    <div class="cart-items" id="cartItems">
+                        <p class="cart-empty">Your cart is empty</p>
+                    </div>
+                    <div class="cart-summary">
+                        <div class="cart-subtotal">
+                            <span>Subtotal</span>
+                            <span id="cartSubtotal">$0.00</span>
+                        </div>
+                        <div class="cart-tax">
+                            <span>Tax (8.05%)</span>
+                            <span id="cartTax">$0.00</span>
+                        </div>
+                        <div class="cart-total">
+                            <span>Total</span>
+                            <span id="cartTotal">$0.00</span>
+                        </div>
+                    </div>
+
+                    <div class="pickup-time">
+                        <label for="pickupTime">Pickup Time</label>
+                        <select id="pickupTime">
+                            <option value="">Select a time...</option>
+                        </select>
+                    </div>
+
+                    <div class="customer-info">
+                        <input type="text" id="customerName" placeholder="Your Name" required>
+                        <input type="tel" id="customerPhone" placeholder="Phone Number" required>
+                    </div>
+
+                    <button class="btn btn-primary btn-order" id="placeOrder" disabled>Place Order</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="location" id="location">
+        <div class="container">
+            <span class="section-label">Come Visit</span>
+            <h2 class="section-title">Find Us</h2>
+
+            <div class="location-content">
+                <div class="location-info">
+                    <div class="location-card">
+                        <div class="location-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                        </div>
+                        <h3>Address</h3>
+                        <p>6822 South Kings Ranch Road<br>Building H STE. 5<br>Gold Canyon, AZ 85118</p>
+                        <a href="https://www.google.com/maps/search/6822+South+Kings+Ranch+Road+Gold+Canyon+AZ+85118" target="_blank" rel="noopener" class="btn btn-secondary">Get Directions</a>
+                    </div>
+
+                    <div class="location-card">
+                        <div class="location-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                        </div>
+                        <h3>Call Us</h3>
+                        <p>(480) 982-0173</p>
+                        <a href="tel:+14809820173" class="btn btn-secondary">Call Now</a>
+                    </div>
+
+                    <div class="location-card">
+                        <div class="location-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </div>
+                        <h3>Follow Us</h3>
+                        <p>@My-Sisters-Cafe</p>
+                        <a href="https://facebook.com/My-Sisters-Cafe" target="_blank" rel="noopener" class="btn btn-secondary">Follow on Facebook</a>
+                    </div>
+                </div>
+
+                <div class="location-map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3333.5!2d-111.43!3d33.37!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzPCsDIyJzEyLjAiTiAxMTHCsDI1JzQ4LjAiVw!5e0!3m2!1sen!2sus!4v1699999999999!5m2!1sen!2sus"
+                        width="100%"
+                        height="400"
+                        style="border:0; border-radius: 12px;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Map showing Gold Canyon, Arizona location">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3 class="footer-logo">
+                        <span class="logo-script">My</span>
+                        <span class="logo-main">Sister's</span>
+                        <span class="logo-cafe">Cafe</span>
+                    </h3>
+                    <p class="footer-est">EST. 2024</p>
+                    <p>Where every cup feels like home</p>
+                    <div class="footer-social">
+                        <a href="https://facebook.com/My-Sisters-Cafe" target="_blank" rel="noopener" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#order">Order Online</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Visit Us</h4>
+                    <ul>
+                        <li><a href="#hours">Hours</a></li>
+                        <li><a href="#location">Location</a></li>
+                        <li><a href="tel:+14809820173">Call Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p>6822 South Kings Ranch Road<br>Building H STE. 5<br>Gold Canyon, AZ 85118</p>
+                    <p><strong>(480) 982-0173</strong></p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 My Sister's Cafe. All rights reserved.</p>
+                <p>Made with love in Gold Canyon, Arizona</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Order Confirmation Modal -->
+    <div class="modal" id="orderModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+            </div>
+            <h2>Order Confirmed!</h2>
+            <p class="modal-message">Thank you for your order! We're preparing it now.</p>
+            <div class="modal-details" id="modalDetails">
+                <!-- Populated by JavaScript -->
+            </div>
+            <p class="modal-note">This is a demo - no actual order has been placed.</p>
+            <button class="btn btn-primary" id="modalDone">Done</button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
